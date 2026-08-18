@@ -20,6 +20,8 @@
 .set XexLoadImage,                      0x8007D7C0
 .set XexUnloadImage,                    0x8007D0E8
 
+.set XexGetModuleHandle,                0x81A72E74
+
 .set memcmp,                            0x80117200  # Can be substituted for XeCryptMemDiff if memcmp is not available (or anything with same signature and behavior) (do NOT use RtlCompareMemory, it doesn't return 0 on matching data)
 
 # System call functions:
