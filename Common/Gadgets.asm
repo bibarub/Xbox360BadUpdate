@@ -705,7 +705,7 @@
         #   blr
         ###########################################################
         .fill   0x50, 1, 0x00
-        .long   0x00000000, \ptr_val - lwz_r3_off_r3_disp 		# r31 - address to dereference
+55:        .long   0x00000000, \ptr_val - lwz_r3_off_r3_disp 		# r31 - address to dereference
         .long   mr_r31_to_r3              						# lr
         .long   0x00000000
 		
@@ -795,7 +795,7 @@
 		#	blr
 		###########################################################
 		.fill 	0x60, 1, 0x00
-		.long	0x00000000, \addr		# r31 - address to store constant at
+55:		.long	0x00000000, \addr		# r31 - address to store constant at
 		.long	stw_r3					# lr
 		.long	0x00000000
 		
